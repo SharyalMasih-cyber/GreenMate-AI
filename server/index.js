@@ -32,5 +32,8 @@ app.all('/api/gardenmate', (req, res) => runHandler(gardenmateHandler, req, res)
 app.all('/api/garden-image-designer', (req, res) => runHandler(gardenImageHandler, req, res));
 app.get('/api/health', (_req, res) => res.json({ ok: true, service: 'GreenMate local API' }));
 
-const port = Number(process.env.API_PORT || 8787);
-app.listen(port, '127.0.0.1', () => console.log(`GreenMate local API running at http://127.0.0.1:${port}`));
+const port = Number(process.env.PORT || process.env.API_PORT || 8787);
+
+app.listen(port, '0.0.0.0', () => {
+  console.log(`GreenMate API running on port ${port}`);
+});

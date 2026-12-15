@@ -1,0 +1,3 @@
+# Supabase remains the authentication and database provider for GREENMATE AI.
+# Supabase project configuration and database migrations for GreenMate AI.
+# Their former Deno Edge Function sources are archived in migration-archive/supabase-edge-functions/.
